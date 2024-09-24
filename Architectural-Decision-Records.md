@@ -16,3 +16,22 @@ Im Hinblick auf den gesetzten Zeitrahmen von weniger als vier Wochen, unterschie
 #### Entscheidung
 
 Wir haben uns für einen Monolithen entschieden, weil dieser gerade in der Anfangsphase eines Prototypen leichter zu verstehen und zu warten ist. Dieser beinhaltet Backend und Frontend und spricht mit einer Datenbank.
+
+## Technologie-Stack
+
+### Backend in PHP / Laravel
+
+#### Kontext und Problemdefinition
+
+Um Erfahrungen in einem praxisähnlichen Umfeld sammeln zu können, haben wir unsere Vorerfahrungen mit serverseitigen Programmiersprachen vergleichen.
+
+#### Erwogene Optionen
+
+* Java
+* JavaScript
+* PHP
+
+## Entscheidung
+
+Die größte Schnittmenge gibt es bei PHP und JavaScript. Aufgrund der leichten Verfügbarkeit wird das Backend in PHP geschrieben.
+Laravel eignet sich für die schnelle Entwicklung und ist am Markt gefragt.
