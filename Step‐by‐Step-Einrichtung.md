@@ -42,7 +42,7 @@ Zu diesem Zweck müssen Docker und Docker Compose installiert sein.
 Da Sail bereits Teil von neueren Laravel Installationen ist, muss nur folgender Befehl ausgeführt werden, um die docker-compose.yml vorkonfigurieren zu lassen sowie die entsprechenden Images herunterzuladen:
  
 ```bash
-php artisan sail:install --with=mailpit,mariadb,selenium`
+php artisan sail:install --with=mailpit,mariadb,selenium
 ```
 
 Die hiermit erstellte docker-compose.yml liegt bereits im Repository und kann nach Belieben angepasst werden.  
