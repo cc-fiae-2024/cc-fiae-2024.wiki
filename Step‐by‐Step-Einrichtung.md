@@ -17,7 +17,7 @@ laravel new cc-fiae-2024 --jet --stack=livewire --api --dark --teams --database=
 > `laravel new cc-fiae-2024` erstellt ein neues Laravel Projekt im Ordner cc-fiae-2024  
 > `--jet` überspringt die Frage ob JetStream oder Breeze installiert werden darf (hier wird JetStream installiert)  
 > `--stack=livewire` überspringt die Frage, ob Livewire oder Vue mit Inertia installiert wird (hier wird Livewire installiert)  
-> `--api` fügt API support für granularen API Zugriff einzelner Benutzer hinzu
+> `--api` fügt API support für granularen API Zugriff einzelner Benutzer hinzu  
 > `--dark` fügt Dark Mode Support in JetStream hinzu  
 > `--teams` fügt Teams Support in JetStream hinzu  
 > `--verification` fügt E-Mail Verifizierung in JetStream hinzu  
