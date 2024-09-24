@@ -37,7 +37,7 @@ Alternativ kann auch nur `laravel new cc-fiae-2024` ausgeführt werden - hier ka
 ## Laravel Sail / Docker
 
 [Sail](https://laravel.com/docs/11.x/sail) ist ein Wrapper, um Laravel einfach im Docker Kontext nutzen zu können.  
-Zu diesem Zweck muss Docker installiert sein.
+Zu diesem Zweck müssen Docker und Docker Compose installiert sein.
 
 Da Sail bereits Teil von neueren Laravel Installationen ist, muss nur folgender Befehl ausgeführt werden, um die docker-compose.yml vorkonfigurieren zu lassen sowie die entsprechenden Images herunterzuladen:
  
