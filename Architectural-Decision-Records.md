@@ -57,7 +57,6 @@ Wir haben das Repo mit Jetstream erzeugt, um weniger eigenen Code schreiben zu m
 
 Um unsere Erwartungen an Barrierefreiheit zu erfüllen, wollen wir nur dort Frontend-Technologien einsetzen, wo sie mit Laravel zusammenarbeiten.
 
-
 #### Erwogene Optionen
 
 * Vue
@@ -68,3 +67,21 @@ Um unsere Erwartungen an Barrierefreiheit zu erfüllen, wollen wir nur dort Fron
 #### Entscheidung
 
 Wir haben uns für vollständige serverseitiges Rendering mit Blade entschieden, um die Lernkurve gering zu halten.
+
+### Datenbank
+
+#### Kontext und Problemdefinition
+
+Wir wollen eine relationale Datenbank verwenden, um Einträge zu persistieren. Wir rechnen mit mehr als einem gleichzeitigen Zugriff.
+
+#### Erwogene Optionen
+
+* SQLite
+* MariaDB
+* MySQL
+* PostgreSQL
+* Dateisystem
+
+#### Entscheidung
+
+Wir haben uns für MariaDB entschieden, weil dies größtenteils kompatibel zu MySQL ist, während es gleichzeitig in vielen LAMP (Linux, Apache, MySQL, PHP) angeboten wird.
