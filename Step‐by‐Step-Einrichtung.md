@@ -1,0 +1,25 @@
+# Installation Laravel 11 + Jetstream + Sail
+
+## Vorab muss folgendes für eine initiale Einrichtung ohne Docker installiert werden:
+- Installation PHP 8
+- Installation Composer
+- Installation laravel installer (composer package)
+- Installation Node.js (hier wurde Version 20 LTS genutzt)
+
+## Installation von Laravel 11 per CLI installer
+
+1. Ausführung des Befehls:
+
+`$ laravel new cc-fiae-2024 --github --organization=cc-fiae-2024 --jet --stack=livewire --dark --teams --database=mariadb --verification --pest`
+> `--github` benötigt eine authentifizierte gh CLI  
+> `--jet` überspringt die Frage ob JetStream oder Breeze installiert werden darf  
+> `--stack=livewire` überspringt die Frage, ob Livewire oder Vue mit Inertia installiert wird (hier wird Livewire installiert)  
+> `--dark` fügt Dark Mode Support in JetStream hinzu  
+> `--teams` fügt Teams Support in JetStream hinzu  
+> `--verification` fügt E-Mail Verifizierung in JetStream hinzu  
+> `--database=mariadb` setzt MariaDB als Standard-Datenbank  
+> `--pest` nutzt Pest statt PHPUnit als Standard Testing Framework
+
+2. Es wird nur nach optionalen Features gefragt (alle sollten angehakt sein) - Wir bestätigen mit "Enter"
+3. Es kommt die Frage "New database migrations were added. Would you like to re-run your migrations?" [ ] Yes [x] No
+  - Wir haben noch keine Datenbank, also wählen wir "No"
