@@ -36,6 +36,21 @@ Um Erfahrungen in einem praxisähnlichen Umfeld sammeln zu können, haben wir un
 Die größte Schnittmenge gibt es bei PHP und JavaScript. Aufgrund der leichten Verfügbarkeit wird das Backend in PHP geschrieben.
 Laravel eignet sich für die schnelle Entwicklung und ist am Markt gefragt.
 
+### Breeze oder Jetstream
+
+#### Kontext und Problemdefinition
+
+Breeze ist leichter zu erlernen, aber Jetstream bietet mehr Funktionalität. Im Hinblick auf die Domäne brauchen wir gruppenbasierte Autorisierung.
+
+#### Erwogene Optionen
+
+* Breeze
+* Jetstream
+
+#### Entscheidung
+
+Wir haben das Repo mit Jetstream erzeugt, um weniger eigenen Code schreiben zu müssen und stattdessen von der Laravel-Community zu profitieren.
+
 ### Frontend
 
 #### Kontext und Problemdefinition
