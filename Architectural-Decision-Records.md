@@ -31,7 +31,25 @@ Um Erfahrungen in einem praxisähnlichen Umfeld sammeln zu können, haben wir un
 * JavaScript
 * PHP
 
-## Entscheidung
+#### Entscheidung
 
 Die größte Schnittmenge gibt es bei PHP und JavaScript. Aufgrund der leichten Verfügbarkeit wird das Backend in PHP geschrieben.
 Laravel eignet sich für die schnelle Entwicklung und ist am Markt gefragt.
+
+### Frontend
+
+#### Kontext und Problemdefinition
+
+Um unsere Erwartungen an Barrierefreiheit zu erfüllen, wollen wir nur dort Frontend-Technologien einsetzen, wo sie mit Laravel zusammenarbeiten.
+
+
+#### Erwogene Optionen
+
+* Vue
+* React
+* Alpine
+* Blade
+
+#### Entscheidung
+
+Wir haben uns für vollständige serverseitiges Rendering mit Blade entschieden, um die Lernkurve gering zu halten.
