@@ -10,7 +10,7 @@
 
 1. Ausführung des Befehls:
 
-`$ laravel new cc-fiae-2024 --github --organization=cc-fiae-2024 --jet --stack=livewire --dark --teams --database=mariadb --verification --pest`
+`$ laravel new cc-fiae-2024 --jet --stack=livewire --dark --teams --database=mariadb --verification --pest --github --organization=cc-fiae-2024`
 > `--github` benötigt eine authentifizierte `gh` [CLI](https://cli.github.com/), kann optional weggelassen werden  
 > `--organization=cc-fiae-2024` fügt das Repository dieser (cc-fiae-2024) GitHub Organisation hinzu, nur in Verbindung mit `gh` möglich 
 >  
