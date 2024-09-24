@@ -2,9 +2,9 @@
 
 ## Vorab muss folgendes für eine initiale Einrichtung ohne Docker installiert werden:
 - Installation PHP 8
-- Installation Composer
-- Installation laravel installer (composer package)
-- Installation Node.js (hier wurde Version 20 LTS genutzt)
+- Installation von [Composer](https://getcomposer.org/)
+- Installation vom [Laravel Installer](https://laravel.com/docs/11.x#creating-a-laravel-project)
+- Installation von [Node.js](https://nodejs.org/en/download/) (hier wurde Version 20 LTS genutzt)
 
 ## Installation von Laravel 11 per CLI installer
 
