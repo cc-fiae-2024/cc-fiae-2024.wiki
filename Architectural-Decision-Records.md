@@ -85,3 +85,18 @@ Wir wollen eine relationale Datenbank verwenden, um Einträge zu persistieren. W
 #### Entscheidung
 
 Wir haben uns für MariaDB entschieden, weil dies größtenteils kompatibel zu MySQL ist, während es gleichzeitig in vielen LAMP (Linux, Apache, MySQL, PHP) angeboten wird.
+
+### Testing-Framework
+
+#### Kontext und Problemdefinitionen
+
+Um Qualität sichern zu können, wollen wir Unit Tests schreiben. Diese werden lokal und in einer CI ausgeführt.
+
+#### Erwogene Optionen
+
+* PHPUnit
+* Pest
+
+#### Entscheidung
+
+Wir haben uns für Pest und damit BDD (Behaviour Driven Development) entschieden, weil sich damit Tests leichter lesen lassen.
