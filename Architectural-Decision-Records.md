@@ -1,0 +1,1 @@
+Nachfolgend werden [Entscheidungen im Bezug auf die Software-Architektur](https://adr.github.io/) festgehalten.
