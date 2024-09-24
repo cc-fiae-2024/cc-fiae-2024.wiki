@@ -11,7 +11,9 @@
 1. Ausführung des Befehls:
 
 `$ laravel new cc-fiae-2024 --github --organization=cc-fiae-2024 --jet --stack=livewire --dark --teams --database=mariadb --verification --pest`
-> `--github` benötigt eine authentifizierte gh CLI  
+> `--github` benötigt eine authentifizierte `gh` [CLI](https://cli.github.com/), kann optional weggelassen werden  
+> `--organization=cc-fiae-2024` fügt das Repository dieser (cc-fiae-2024) GitHub Organisation hinzu, nur in Verbindung mit `gh` möglich 
+>  
 > `--jet` überspringt die Frage ob JetStream oder Breeze installiert werden darf  
 > `--stack=livewire` überspringt die Frage, ob Livewire oder Vue mit Inertia installiert wird (hier wird Livewire installiert)  
 > `--dark` fügt Dark Mode Support in JetStream hinzu  
