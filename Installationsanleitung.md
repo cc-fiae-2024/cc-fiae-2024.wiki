@@ -43,8 +43,10 @@ vim .env # Edit APP_PORT to 8080 for example, Add WWWGROUP=1000 and WWWUSER=1000
 ```
 Vergleiche [Error while installing Laravel in docker #RUN groupadd --force -g sail](https://stackoverflow.com/a/75070438)
 
-Herunterladen und bauen der Docker-Images:
+Herunterladen und bauen der Docker-Images sowie Abhängigkeiten von PHP installieren:
 
 ```bash
-docker-compose up
+composer install
+./vendor/bin/sail up -d
+./vendor/bin/sail artisan migrate
 ```
