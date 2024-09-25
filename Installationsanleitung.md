@@ -9,7 +9,7 @@ Folgende Software ist Voraussetzung:
 Mit Docker:
 - git
 - Docker
-- Docker Compose
+- [Docker Compose](https://github.com/docker/compose/releases/) (von GitHub, weil die Version in den Distributionen nicht funktioniert)
 
 Ohne Docker:
 - git
@@ -34,3 +34,17 @@ git clone git@github.com:cc-fiae-2024/cc-fiae-2024.git
 ## macOS
 
 ## Linux
+
+Anpassen der `.env`-Datei:
+
+```bash
+cp .env.example .env
+vim .env # Edit APP_PORT to 8080 for example, Add WWWGROUP=1000 and WWWUSER=1000 (see `id $USER` for value) at the end of the file.
+```
+Vergleiche [Error while installing Laravel in docker #RUN groupadd --force -g sail](https://stackoverflow.com/a/75070438)
+
+Herunterladen und bauen der Docker-Images:
+
+```bash
+docker-compose up
+```
