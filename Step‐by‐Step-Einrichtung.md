@@ -1,7 +1,7 @@
 # Installation Laravel 11 + Jetstream + Sail
 
-Achtung - dieser Artikel beschreibt die Einrichtung des Projektes von Beginn an.  
-Für die Einrichtung des bestehenden Projektes bitte die Installationsanleitung hinzuziehen!
+> Achtung - dieser Artikel beschreibt die Einrichtung des Projektes von Beginn an.  
+> Für die Einrichtung des bestehenden Projektes bitte die Installationsanleitung hinzuziehen!
 
 ## Initiales Setup
 - PHP 8
