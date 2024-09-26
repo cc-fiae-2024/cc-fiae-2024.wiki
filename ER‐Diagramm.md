@@ -20,6 +20,10 @@ erDiagram
         string Name
     }
 
+    BENUTZER {
+        string E-Mail
+    }
+
     VERANSTALTER {
       string Firmenname
       string Kontaktinformationen
@@ -40,6 +44,8 @@ erDiagram
     VERANSTALTER ||--o{ VERANSTALTUNG : "verwaltet"
     BESUCHER }o--o{ VERANSTALTUNG : "nimmt teil"
     VERANSTALTUNG ||--|| ORT : "gehört zu"
+    BENUTZER ||--|| BESUCHER : ""
+    BENUTZER ||--|| VERANSTALTER : ""
     VERANSTALTUNG ||--o{ FOTO : "hat"
     ORT }|--|| BUNDESLAND : "gehört zu"
 ```
