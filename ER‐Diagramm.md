@@ -43,3 +43,11 @@ erDiagram
     VERANSTALTUNG ||--o{ FOTO : "hat"
     ORT }|--|| BUNDESLAND : "gehört zu"
 ```
+
+<details>
+<summary>Doku</summary>
+
+[Dokumentation](https://mermaid.js.org/syntax/entityRelationshipDiagram.html)
+
+[Live Editor](https://mermaid.live/)
+</details>
