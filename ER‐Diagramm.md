@@ -21,7 +21,19 @@ erDiagram
     }
 
     BENUTZER {
-        string E-Mail
+        int id
+        string name
+        string email
+        datetime email_verified_at
+        string password
+        string two_factor_secret
+        string two_factor_recovery_codes
+        datetime two_factor_confirmed_at
+        string remember_token
+        int current_team_id
+        string profile_photo_path
+        datetime created_at
+        datetime updated_at
     }
 
     VERANSTALTER {
@@ -44,8 +56,8 @@ erDiagram
     VERANSTALTER ||--o{ VERANSTALTUNG : "verwaltet"
     BESUCHER }o--o{ VERANSTALTUNG : "nimmt teil"
     VERANSTALTUNG ||--|| ORT : "gehört zu"
-    BENUTZER ||--|| BESUCHER : ""
-    BENUTZER ||--|| VERANSTALTER : ""
+    BENUTZER ||--|| BESUCHER : "ist"
+    BENUTZER ||--|| VERANSTALTER : "ist"
     VERANSTALTUNG ||--o{ FOTO : "hat"
     ORT }|--|| BUNDESLAND : "gehört zu"
 ```
