@@ -21,7 +21,7 @@ erDiagram
     }
 
     BENUTZER {
-        int id
+        int id PK
         string name
         string email
         datetime email_verified_at
