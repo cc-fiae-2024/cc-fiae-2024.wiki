@@ -15,7 +15,7 @@ Um Zero-Downtime zu erzielen, arbeitet Deployer mit Symlinks und verschiedenen O
 
 Die Ordnerstruktur würde in unserem Setup dann in etwa so aussehen:
 ```
-/var/www/virtual/ccfiae24/cc-fiae-2024  // Das root-Verzeichnis vom Deployment
+/var/www/virtual/ccfiae24/eventguru     // Das root-Verzeichnis vom Deployment
  |- current -> releases/1               // Symlink zum aktuellen Release
  |- releases                            // Alle Releases
     |- 1                                // eigentliche Ordner der Applikation-Releases
