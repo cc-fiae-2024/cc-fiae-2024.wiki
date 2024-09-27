@@ -13,18 +13,20 @@ Eine davon nennt sich [Deployer](https://deployer.org/) und ist mir schon bei ei
 
 Um Zero-Downtime zu erzielen, arbeitet Deployer mit Symlinks und verschiedenen Ordnern von Releases, um im Zweifel wieder auf einen vorherigen Stand rollbacken zu können.
 
-Die Ordnerstruktur sieht dann in etwa so aus:
+Die Ordnerstruktur würde in unserem Setup dann in etwa so aussehen:
 ```
-~/example                      // Das root-Verzeichnis vom Deployment
- |- current -> releases/1      // Symlink zum aktuellen Release
- |- releases                   // Alle Releases
-    |- 1                       // eigentliche Ordner der Applikation-Releases
+/var/www/virtual/ccfiae24/cc-fiae-2024  // Das root-Verzeichnis vom Deployment
+ |- current -> releases/1               // Symlink zum aktuellen Release
+ |- releases                            // Alle Releases
+    |- 1                                // eigentliche Ordner der Applikation-Releases
        |- ...
-       |- .env -> shared/.env  // Symlink zur geteilten .env Datei
- |- shared                     // Verzeichnis für weitere geteilte Ordner/Dateien (Uploads, Bilder, ...)
+       |- .env -> shared/.env           // Symlink zur geteilten .env Datei
+ |- shared                              // Verzeichnis für weitere geteilte Ordner/Dateien (Uploads, Bilder, ...)
     |- ...
-    |- .env                    // Beispiel: geteilte .env file
- |- .dep                       // Deployer Konfigurationsdateien
+    |- .env                             // Beispiel: geteilte .env file
+ |- .dep                                // Deployer Konfigurationsdateien
+
+/var/www/virtual/ccfiae24/html          // Symlink auf das current/public Verzeichnis im Deployment
 ```
 
 Deployer bietet zudem eine [GitHub Action](https://deployer.org/docs/7.x/ci-cd) für das Deployment.
