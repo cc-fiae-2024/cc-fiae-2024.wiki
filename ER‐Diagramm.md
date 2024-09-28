@@ -56,8 +56,8 @@ erDiagram
     VERANSTALTER ||--o{ VERANSTALTUNG : "verwaltet"
     BESUCHER }o--o{ VERANSTALTUNG : "nimmt teil"
     VERANSTALTUNG ||--|| ORT : "gehört zu"
-    BENUTZER ||--|| BESUCHER : "ist"
-    BENUTZER ||--|| VERANSTALTER : "ist"
+    BENUTZER ||--o| BESUCHER : "ist"
+    BENUTZER ||--o| VERANSTALTER : "ist"
     VERANSTALTUNG ||--o{ FOTO : "hat"
     ORT }|--|| BUNDESLAND : "gehört zu"
 ```
