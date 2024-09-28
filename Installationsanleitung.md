@@ -49,5 +49,8 @@ Herunterladen und bauen der Docker-Images sowie Abhängigkeiten von PHP installi
 ```bash
 composer install
 ./vendor/bin/sail up -d
+./vendor/bin/sail artisan key:generate 
 ./vendor/bin/sail artisan migrate
+./vendor/bin/sail npm install
+./vendor/bin/sail npm run build
 ```
