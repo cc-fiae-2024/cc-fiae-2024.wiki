@@ -33,7 +33,7 @@ git clone git@github.com:cc-fiae-2024/cc-fiae-2024.git
 ## Windows
 
 Für einen Schnellstart sollte auf Software zurückgegriffen werden, die die benötigten Services bereitstellt und verwaltet:
-- [Laragon](https://laragon.org/download/)
+- [Laragon](https://laragon.org/download/) -> [Anleitung](#Laragon)
   - bringt wie XAMPP bereits PHP und MySQL mit, zusätzlich auch Composer und NodeJS (und damit das beste Gesamtpaket)
 - [XAMPP mit PHP 8.2.x](https://www.apachefriends.org/download.html)
   - bringt PHP und MySQL mit
@@ -42,6 +42,12 @@ Für einen Schnellstart sollte auf Software zurückgegriffen werden, die die ben
 - [Laravel Herd](https://herd.laravel.com/windows) + [Dbngin](https://dbngin.com/)
   - Herd hat eingebaute Datenbankverwaltung lediglich in der Pro Version, daher kann man hier DBngin hinzuziehen
   - Composer und Node.js sind bereits an Bord
+
+### Laragon
+
+1. Laragon herunterladen
+2. PHP, Apache & Node.js updaten
+3. Laragon zu PATH hinzufügen
 
 ## macOS
 
