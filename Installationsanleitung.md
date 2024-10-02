@@ -55,6 +55,7 @@ Für einen Schnellstart sollte auf Software zurückgegriffen werden, die die ben
    - Node.js: [Guide](https://github.com/leokhoa/laragon/wiki/%5BTutorial%5D-How-to-add-another-Node.js-version-to-Laragon)
      - [Download-Seite (Prebuilt Binaries)](https://nodejs.org/en/download/prebuilt-binaries) -> **v20.x (LTS)** for **Windows** running **x64**
 3. Laragon zu PATH hinzufügen
+  - Tools -> Path -> Add Laragon to Path
 4. Laragon bzw. Dienste neu starten
 5. Projekt in den `www` Ordner von Laragon kopieren/verschieben/klonen
 6. In MySQL eine neue Datenbank anlegen, z.B. `eventguru`
