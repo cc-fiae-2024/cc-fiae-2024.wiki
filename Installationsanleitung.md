@@ -51,6 +51,7 @@ Für einen Schnellstart sollte auf Software zurückgegriffen werden, die die ben
      - [Download-Seite](https://www.apachelounge.com/download/) -> httpd-2.4.xx-yyyyy-win64-VS17.zip
    - PHP 8.3: [Guide](https://github.com/leokhoa/laragon/wiki/%5BTutorial%5D-How-to-add-another-PHP-version-(PHP-8.3.4))
      - [Download-Seite](https://windows.php.net/) -> PHP 8.3 -> VS16 x64 Non Thread Safe (zip)
+     - Alternativ die "Quick Add" Funktion von Laragon verwenden: [Link](https://github.com/leokhoa/laragon/wiki/%5BTutorial%5D-How-to-add-another-PHP-version-(PHP-8.3.4)#quick-add)
    - Node.js: [Guide](https://github.com/leokhoa/laragon/wiki/%5BTutorial%5D-How-to-add-another-Node.js-version-to-Laragon)
      - [Download-Seite (Prebuilt Binaries)](https://nodejs.org/en/download/prebuilt-binaries) -> **v20.x (LTS)** for **Windows** running **x64**
 3. Laragon zu PATH hinzufügen
