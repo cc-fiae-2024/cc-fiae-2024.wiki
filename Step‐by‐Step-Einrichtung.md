@@ -103,6 +103,23 @@ php artisan migrate
 
 Der Output sollte in etwa 1:1 wie im vorrangegangen Abschnitt "Sail / Docker" aussehen.
 
+# Deployment auf Uberspace
+
+Die folgenden Schritte wurden getätigt, damit automatisierte Deployments auf Deployer ausgeführt werden können:
+
+1. Per SSH auf den Uberspace Server verbinden
+2. SSH Key Pair für das Deployment __auf diesem Uberspace Server__ erstellen und im Repository hinzufügen:
+    - `ssh-keygen -t ed25519 -C "GitHub Deployment Key"`
+    - Inhalt des Public Keys kopieren
+    - Unter der [Settings -> Deploy keys](https://github.com/cc-fiae-2024/eventguru-app/settings/keys) Seite den Key einfügen und mit read-only Berechtigungen hinzufügen
+3. GitHub Server zu known_hosts hinzufügen
+    - Entweder den Inhalt [dieser Seite](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints) in `~/.ssh/known_hosts` hinzufügen...
+    - ... oder per `ssh -T git@github.com` die Verbindung testen und die Frage `Are you sure you want to continue connecting (yes/no)?` mit `yes` beantworten
+
+Da die aktuelle Config in `deployer.yml` bereits vorliegt, muss kein initiales Setup mehr erledigt werden.  
+Ansonsten würde man bei einer neuen Einrichtung ein `vendor/bin/dep init` ausführen und dort die Fragen entsprechend beantworten.  
+Der Deployment Pfad sollte z.B. immer `/var/www/virtual/DEIN_UBERSPACE_NAME/eventguru` sein, während der Host vom Uberspace abhängt.
+
 ## Aktueller Stand
 
 - Laravel ist mit einigen zusätzlichen Paketen installiert
