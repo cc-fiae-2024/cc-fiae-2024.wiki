@@ -46,8 +46,36 @@ Für einen Schnellstart sollte auf Software zurückgegriffen werden, die die ben
 ### Laragon
 
 1. Laragon herunterladen
-2. PHP, Apache & Node.js updaten
+2. Neue PHP, Apache & Node.js Versionen herunterladen und in Laragon importieren:
+   - Apache 2.4.x: [Guide](https://github.com/leokhoa/laragon/wiki/%5BTutorial%5D-How-to-add-another-Apache-version)
+     - [Download-Seite](https://www.apachelounge.com/download/) -> httpd-2.4.xx-yyyyy-win64-VS17.zip
+   - PHP 8.3: [Guide](https://github.com/leokhoa/laragon/wiki/%5BTutorial%5D-How-to-add-another-PHP-version-(PHP-8.3.4))
+     - [Download-Seite](https://windows.php.net/) -> PHP 8.3 -> VS16 x64 Non Thread Safe (zip)
+   - Node.js: [Guide](https://github.com/leokhoa/laragon/wiki/%5BTutorial%5D-How-to-add-another-Node.js-version-to-Laragon)
+     - [Download-Seite (Prebuilt Binaries)](https://nodejs.org/en/download/prebuilt-binaries) -> **v20.x (LTS)** for **Windows** running **x64**
 3. Laragon zu PATH hinzufügen
+4. Laragon bzw. Dienste neu starten
+5. Projekt in den `www` Ordner von Laragon kopieren/verschieben/klonen
+6. In MySQL eine neue Datenbank anlegen, z.B. `eventguru`
+7. Die `.env` Datei mit den Daten der Laragon-Installation anpassen:
+    ```ini
+    APP_URL=http://eventguru-app.test
+    DB_CONNECTION=mysql
+    DB_HOST=127.0.0.1
+    DB_PORT=3306
+    DB_DATABASE=eventguru
+    DB_USERNAME=root
+    DB_PASSWORD=    
+    ```
+8. Kommandozeile im Projekt-Ordner (z.B. `www/eventguru-app`) öffnen und nacheinander die Befehle zur Installation ausführen:
+    ```bash
+    composer install
+    php -r "file_exists('.env') || copy('.env.example', '.env');"
+    php artisan key:generate
+    php artisan migrate
+    npm install
+    npm run build
+    ```
 
 ## macOS
 
