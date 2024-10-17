@@ -14,6 +14,7 @@ Mit Docker:
 Ohne Docker:
 - git
 - PHP 8.1/8.2/8.3 mit folgenden Erweiterungen:
+  - gd
   - pdo-mysql
   - xml
 - Composer
